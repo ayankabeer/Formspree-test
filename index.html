@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#efeeea",
+                    "on-secondary-fixed-variant": "#474747",
+                    "on-tertiary-container": "#333028",
+                    "tertiary-container": "#9d978d",
+                    "on-background": "#1b1c1a",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#ffdea7",
+                    "secondary": "#5f5e5e",
+                    "outline-variant": "#d1c5b5",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#e5c283",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#fbf9f5",
+                    "on-primary-fixed": "#271900",
+                    "on-primary-fixed-variant": "#5b4310",
+                    "secondary-container": "#e4e2e1",
+                    "surface-bright": "#fbf9f5",
+                    "surface-variant": "#e4e2de",
+                    "tertiary-fixed-dim": "#ccc6bb",
+                    "on-secondary": "#ffffff",
+                    "surface": "#fbf9f5",
+                    "surface-container-high": "#eae8e4",
+                    "on-tertiary-fixed": "#1e1b15",
+                    "surface-tint": "#755a26",
+                    "on-error": "#ffffff",
+                    "primary": "#755a26",
+                    "surface-dim": "#dbdad6",
+                    "inverse-primary": "#e5c283",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-container": "#412c00",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#b39359",
+                    "inverse-surface": "#30312e",
+                    "inverse-on-surface": "#f2f0ed",
+                    "tertiary-fixed": "#e9e2d7",
+                    "on-surface": "#1b1c1a",
+                    "outline": "#7f7668",
+                    "tertiary": "#625e55",
+                    "secondary-fixed": "#e4e2e1",
+                    "on-tertiary-fixed-variant": "#4a463e",
+                    "on-surface-variant": "#4d463a",
+                    "surface-container-highest": "#e4e2de",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-container-low": "#f5f3ef",
+                    "on-secondary-container": "#656464"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 40px 60px rgba(27, 28, 26, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f5]/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">menu</span>
+</div>
+<h1 class="text-xl font-headline italic tracking-widest text-on-surface">L'ART CULINAIRE</h1>
+<button class="font-label text-sm tracking-widest text-primary border-b border-primary/20 pb-0.5 hover:opacity-70 transition-opacity">RESERVE</button>
+</header>
+<main class="pt-24 pb-32 min-h-screen flex flex-col items-center">
+<!-- Hero Section Asymmetry -->
+<section class="w-full max-w-6xl px-6 mb-16 md:mb-24 grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+<div class="md:col-span-7 relative">
+<div class="aspect-[4/5] md:aspect-[16/9] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Elegant fine dining table setting with crystal glassware, white linen, and warm atmospheric candlelight in a sophisticated restaurant interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwv_9JonqVW8mrBftrv39BiBHsSRhRbtvBFUOKdoRXSQ1H3jSX3JUEmqfQGDTSIzTkpuSiswcef5n-EW7vlVmZvfjXj9WdzmBWvvNhAi04Yz02oJZrAR9vBt6ExihSDk3sX40k6nh3JZ_e1NONtMD6oDVVuHNnI2__1gtR_ISsKp-IVXgcwyBYUWIWZqu10yWEhjUVLcSmwpkQKTYFMyg0GSkxM5h_EH3yoHHcX-DACq34rDHpq747xEur0OKO7gS2TOg2-2WOidvq"/>
+</div>
+<div class="absolute -bottom-12 -right-6 md:right-12 bg-surface-container-lowest p-8 editorial-shadow hidden md:block">
+<p class="font-headline italic text-2xl text-on-surface leading-snug">
+                        "Cuisine is the art of <br/>transforming nature into <br/>culture."
+                    </p>
+</div>
+</div>
+<div class="md:col-span-5 pt-12 md:pt-0">
+<span class="font-label text-[10px] tracking-[0.2em] uppercase text-primary mb-4 block">Table d'Hôte</span>
+<h2 class="text-5xl md:text-7xl font-headline italic text-on-surface mb-6 leading-tight">Secure your <br/>experience.</h2>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed max-w-sm">
+                    We invite you to join us for an evening of curated excellence. Please provide your details below to request a table.
+                </p>
+</div>
+</section>
+<!-- Reservation Form -->
+<section class="w-full max-w-4xl px-6">
+<div class="bg-surface-container-low p-8 md:p-16 relative">
+
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-32 h-32 border-r border-t border-outline-variant/30 -m-4 hidden md:block"></div>
+
+<form action="https://formspree.io/f/mojpyjlj" method="POST">
+
+<!-- Hidden Time Input -->
+<input type="hidden" name="time" id="selected-time" value="19:15">
+
+<!-- Date & Guests Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+<div class="space-y-2">
+<label class="font-label text-[10px] tracking-[0.1em] uppercase text-on-surface-variant block">Date of Visit</label>
+<input 
+  type="date" 
+  name="date"
+  class="w-full bg-transparent border-0 border-b border-outline-variant py-4 px-0 focus:ring-0 focus:border-primary font-body text-lg text-on-surface"/>
+</div>
+
+<div class="space-y-2">
+<label class="font-label text-[10px] tracking-[0.1em] uppercase text-on-surface-variant block">Number of Guests</label>
+<select 
+  name="guests"
+  class="w-full bg-transparent border-0 border-b border-outline-variant py-4 px-0 focus:ring-0 focus:border-primary font-body text-lg text-on-surface">
+<option value="2">2 Guests</option>
+<option value="3">3 Guests</option>
+<option value="4">4 Guests</option>
+<option value="5-6">5-6 Guests (Private Alcove)</option>
+<option value="large">Larger Party (Inquiry required)</option>
+</select>
+</div>
+
+</div>
+
+<!-- Time Slots -->
+<div class="space-y-6">
+<label class="font-label text-[10px] tracking-[0.1em] uppercase text-on-surface-variant block">Available Time Slots</label>
+
+<div class="grid grid-cols-3 md:grid-cols-6 gap-3">
+
+<button type="button" onclick="setTime('18:00')" class="py-4 border border-outline-variant/20 hover:border-primary">18:00</button>
+
+<button type="button" onclick="setTime('18:30')" class="py-4 border border-outline-variant/20 hover:border-primary">18:30</button>
+
+<button type="button" onclick="setTime('19:15')" class="py-4 bg-primary text-white">19:15</button>
+
+<button type="button" onclick="setTime('20:00')" class="py-4 border border-outline-variant/20 hover:border-primary">20:00</button>
+
+<button type="button" onclick="setTime('20:45')" class="py-4 border border-outline-variant/20 hover:border-primary">20:45</button>
+
+<button type="button" onclick="setTime('21:30')" class="py-4 border border-outline-variant/20 hover:border-primary">21:30</button>
+
+</div>
+</div>
+
+<!-- Personal Info -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 pt-4">
+
+<input type="text" name="name" placeholder="Full Name" class="border-b py-4 w-full"/>
+
+<input type="tel" name="phone" placeholder="Phone Number" class="border-b py-4 w-full"/>
+
+</div>
+
+<!-- Message -->
+<div class="pt-4">
+<textarea name="message" placeholder="Special requests..." class="border-b py-4 w-full"></textarea>
+</div>
+
+<!-- Submit -->
+<div class="pt-8">
+<button type="submit" class="px-12 py-5 bg-primary text-white">
+Confirm Reservation
+</button>
+</div>
+
+</form>
+</div>
+</section>
+
+<!-- JS for time -->
+<script>
+function setTime(time) {
+  document.getElementById("selected-time").value = time;
+}
+</script>
+<!-- Signature Component: Chef's Overlay Hint (Conceptual) -->
+<div class="mt-24 px-6 max-w-4xl w-full">
+<div class="border-t border-outline-variant/30 pt-12 flex flex-col md:flex-row justify-between gap-12">
+<div class="max-w-xs">
+<h4 class="font-headline italic text-xl mb-4">The Evening Program</h4>
+<p class="text-on-surface-variant text-sm font-body leading-relaxed">
+                        Our current 7-course seasonal menu features ingredients sourced from the high plains. Pairings available upon request.
+                    </p>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-24 h-24 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Macro photo of a delicate culinary dish with edible flowers and artistic sauce plating on a textured ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKbnqrB0Mtd_pOvfRmSvAfiwZ_yj00YEP4VnaRH4Ahvv68-EGLmdD20O6s7Xh1g826ZK-HcdP2V0FCQoSn4FTPOdLjshFPD8dzUCFxGS8pdVK1os62mSER8lZ_zq8ryP0mwX8cvgA36YWf6By0nPVSMuxsh9O5D7Q4Uarf5Io4_aGyoLezDPLLqfejp0d1oM481mFR8xMoVM0tpaSPCNZ4y0Fxz4CmVaAidMnAK50Yq3RAHTh4kfiN0YuxBn4mhOo4Ea_51V_Mv3Nl"/>
+</div>
+<div class="w-24 h-24 bg-surface-container overflow-hidden translate-y-6">
+<img class="w-full h-full object-cover" data-alt="Exotic cocktail in a crystal coupe glass with a dried citrus garnish, moody low light setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzTHCXpkseCyn_ElMNzsPKoPDq1SKUcQMsc6OurCmXEVhWUZiTkMSOxvST7rKPMPNZLg4AQeh2gmOwZzPTGlyaQs21y9NsxcJirNRflOGJT6TU_KpWeGQLWImF1zfmj71KKVyVK79eBUvxdnX0emUx53wkUxQ5P4Gr5DjCTmeGSc1IyNxxQVB9VSg0dfljZqWTnwdZQuPDQ8ofVdkpZ73uwjdAmhsLxcrHicih-UXw1nna1Is8P-wHpSIgEzhddVu2DfgjJhlKiW_W"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-16 pb-32 bg-[#f5f3ef] flex flex-col items-center gap-8 px-8 text-center">
+<div class="font-headline italic text-lg text-on-surface">L'ART CULINAIRE</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-label text-xs tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors" href="#">JOURNAL</a>
+<a class="font-label text-xs tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors" href="#">SOURCING</a>
+<a class="font-label text-xs tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors" href="#">PRESS</a>
+<a class="font-label text-xs tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors" href="#">CONTACT</a>
+</nav>
+<p class="font-label text-[10px] tracking-widest uppercase text-on-surface-variant opacity-60">
+            © 2024 L'ART CULINAIRE. CURATED EXCELLENCE.
+        </p>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-20 pb-safe px-4 bg-[#fbf9f5] shadow-[0_-4px_20px_rgba(0,0,0,0.04)] z-50 md:hidden">
+<div class="flex flex-col items-center justify-center text-[#4d463a] opacity-60 pt-2 font-label text-[10px] tracking-[0.1em] uppercase font-bold">
+<span class="material-symbols-outlined mb-1">restaurant_menu</span>
+            MENU
+        </div>
+<div class="flex flex-col items-center justify-center text-[#4d463a] opacity-60 pt-2 font-label text-[10px] tracking-[0.1em] uppercase font-bold">
+<span class="material-symbols-outlined mb-1">auto_awesome_motion</span>
+            GALLERY
+        </div>
+<div class="flex flex-col items-center justify-center text-[#4d463a] opacity-60 pt-2 font-label text-[10px] tracking-[0.1em] uppercase font-bold">
+<span class="material-symbols-outlined mb-1">location_on</span>
+            VISIT
+        </div>
+<div class="flex flex-col items-center justify-center text-[#755a26] border-t-2 border-[#b39359] pt-2 font-label text-[10px] tracking-[0.1em] uppercase font-bold">
+<span class="material-symbols-outlined mb-1">event_available</span>
+            BOOK
+        </div>
+</nav>
+</body></html>
